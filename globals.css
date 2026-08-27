@@ -1,0 +1,37 @@
+:root {
+  --ink: #1c2b3a;
+  --parchment: #f6f1e4;
+  --parchment-dark: #ede5d0;
+  --clay: #b5502b;
+  --clay-dark: #8f3e20;
+  --green: #3f6b4e;
+  --green-light: #e7efe6;
+  --gold: #d9a441;
+  --charcoal: #2a2620;
+  --muted: #8a8270;
+  --line: #d8cfb8;
+  --red: #a33b2e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--parchment);
+  color: var(--charcoal);
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
